@@ -1,0 +1,10 @@
+{
+    "name": "手机端悬浮球",
+    "display_name": "Mobile Floating Ball",
+    "id": "mobile-floating-ball",
+    "version": "1.1.0",
+    "author": "YourName",
+    "description": "专为手机端优化的自动贴边悬浮球",
+    "css": "style.css",
+    "js": "index.js"
+}
